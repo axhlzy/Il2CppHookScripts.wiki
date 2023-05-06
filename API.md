@@ -1,7 +1,4 @@
-#### API
-
-##### Contents
-
+#### Contents
   1. 基础函数
      * [i() == list_images : 列出所有的 Images](#list_images)
      * [c() == list_classes : 列出所有的 Classes](#list_classes)
