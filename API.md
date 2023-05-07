@@ -1,5 +1,5 @@
 #### Contents
-  1. 基础函数
+  1. Commonly used functions
      * [i() == list_images : 列出所有的 Images](#list_images)
      * [c() == list_classes : 列出所有的 Classes](#list_classes)
      * [m() == list_methods : 列出所有的 Methods](#list_methods)
@@ -13,7 +13,7 @@
      * [showMethodInfo / MethodToShow : 查看MethodInfo信息（后者多用在findMethod）](#MethodInfo)
      * [showTypeParent : 查看上级类型，参数为实例指针](#showTypeParent)
      * [showComponents : 查看挂载的脚本](#showComponents)
-  2. 断点函数
+  2. Breakpoint common functions
      * [B : breakPoint 断点函数类 / b : 断点指定的一个函数](#bp)
      * [n/nn : nop 指定的一个函数](#np)
      * [breakInline : InlineHook](#breakInline)
@@ -23,26 +23,28 @@
      * [watch/watchDisabled : MemoryAccessMonitor的简单封装（arm32易崩）](#watch)
      * [StalkerTracePath : StalkerTrace封装,分析调用顺序](#StalkerTracePath)
      * [StalkerTraceEvent : StalkerTraceEvent,分析事件](#StalkerTraceEvent)
-  3. 常用函数Hook的封装
+  3. Encapsulation of common function Hook
      * [HookOnPointerClick ：Hook 点击事件](#HookOnPointerClick)
      * [HookDebugLog : Hook Debug.Log](#HookDebugLog)
      * [HookSetActive : Hook SetActive](#HookSetActive)
      * [HookPlayerPrefs : Hook PlayerPrefs](#HookPlayerPrefs)
+     * [HookSendMessage : Hook UnityPlayer.UnitySendMessage / libunity.so->UnitySendMessage](#HookSendMessage)
      * [B_Button : HookOnPointerClick to get actions](#B_Button)
-     * [PrintHierarchy : 打印当前场景的层级结构](#PrintHierarchy)
+     * [B_Text : hook common text functions](#B_Text)
+     * [PrintHierarchy/PrintHierarchyWithComponents : 打印当前场景的层级结构](#PrintHierarchy)
      * [showArray : 打印Array](#showArray)
      * ...
-  4. Module/Thread相关
+  4. About Module/Thread
      * [listModule : (filterName?: string) => void](#listModule)
      * [listModules : (moduleName: string, printItems?: number) => void](#listModules)
      * [listThreads : (maxCountThreads?: number) => void](#listThreads)
      * [attachCurrentThread : Il2Cpp.Api._threadCurrent()](#attachCurrentThread)
      * [findExport : (exportName: string, moduleName?: string, callback?: (exp: ModuleExportDetails) => void) => void](#findExport)
      * [findImport : (moduleName: string, importName?: string) => void](#findImport)
-  5. lf 系列 （list fields ... ）
+  5. lf series（list fields ... ）
      * [lfs => Il2cppHook\agent\bridge\fix\parseFields.ts](#lfs)
      * ...
-  6. 其他
+  6. Others
      * [get = httpGet / post = httpPost : get/post请求，不需要时注释减小体积](#httpGet)
      * [allocCStr / allocUStr / allocVector / alloc / alloc : 分配字符串，分配内存]()
      * [dumpSo / dumpMem : dump So / dump mem]()
@@ -182,11 +184,19 @@
     
     ![HookPlayerPrefs](https://user-images.githubusercontent.com/20512058/236656816-83577b03-2c6f-4ef6-b4cf-b74176d02445.png)
 
+- **HookSendMessage: Hook HookSendMessage** <a id="HookSendMessage"></a>
+    
+    ![HookSendMessage](https://user-images.githubusercontent.com/20512058/236657403-46f047ae-358c-4863-ba79-9f5e98a23be1.png)
+
 - **B_Button : Hook Button** <a id="B_Button"></a>
     
     ![B_Button](https://user-images.githubusercontent.com/20512058/236656834-cb17f00b-9295-4e61-ad4e-52cb47b459e1.png)
 
     ![B_Button_1](https://user-images.githubusercontent.com/20512058/236656836-5fd2c23d-234a-448e-be2a-0b3fca20d017.png)
+
+- **B_Text : 常用的一些text函数hook** <a id="B_Text"></a>
+
+    ![B_Text](https://user-images.githubusercontent.com/20512058/236657318-7535b36c-d512-495a-a7ed-020b92101b4a.png)
 
 - **PrintHierarchy : 打印当前场景的层级结构** <a id="PrintHierarchy"></a>
 
