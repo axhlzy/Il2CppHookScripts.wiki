@@ -25,11 +25,11 @@ then you can use like this ↓
 
 1. frida attch current app
 ```sh
-$ fnp
+$ fat
 ```
 2. frida spawn app of ${PackageName}
 ```sh
-$ fnp ${PackageName}
+$ fat${PackageName}
 ```
 
 -------
