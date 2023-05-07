@@ -57,171 +57,179 @@
 
 - **i() == list_images 不带参数即列出所有的 Images** <a id="list_images"></a>
   
-    ![list_images](img/list_images.png)
+    ![list_images](https://user-images.githubusercontent.com/20512058/236656580-1cc92a86-2b7a-4028-9a53-c67780b43395.png)
 
 - **c() == list_classes 列出所有的类 list_classes(ptr/strFilter)** <a id="list_classes"></a>
   
-    ![list_classes](img/list_classes.png)
+    ![list_classes](https://user-images.githubusercontent.com/20512058/236656600-1466a93d-0c45-4cff-a498-35a861a0cd92.png)
 
 - **m() == list_methods 列出所有的方法** <a id="list_methods"></a>
   
-    ![list_methods](img/list_methods.png)
+    ![list_methods](https://user-images.githubusercontent.com/20512058/236656622-e680f54d-c3f1-4fff-a393-77ea0412b3f7.png)
 
 - **f() == list_fields 列出所有的字段** <a id="list_fields"></a>
-  
-    ![list_fields](img/list_fields.png)
+
+    ![list_fields](https://user-images.githubusercontent.com/20512058/236656632-bc2dd327-f22c-4136-9637-ff43b07052b4.png)
 
 - **findClass(className) 查找类,一般配合m()使用  m(findClass('className')) === m('className')** <a id="findClass"></a>
   
-    ![findClass](img/findClass.png)
+    ![findClass](https://user-images.githubusercontent.com/20512058/236656645-94e7bed9-c51c-4eec-a3be-0c53a3c26eda.png)
 
 - **findMethod 新版 / find_method 旧版** <a id="findMethod"></a>
-  
-    ![findMethod](img/findMethod.png)
+
+    ![findMethod](https://user-images.githubusercontent.com/20512058/236656654-d2da8169-5119-4174-a3ab-f20d7e0f7b65.png)
 
 - **printExp 作为findMethod的补充版，方便查找函数** <a id="printExp"></a>
     - 第一个参数是查找的函数名
-        ![findMethod](img/printExp_0.png)
+
+    ![printExp_0](https://user-images.githubusercontent.com/20512058/236656669-896db149-3a5b-4d10-855a-f0670d06dabd.png)
+
     - 第二个参数标识是否全局查找（默认在常用的函数中查找，因为是遍历嘛，这样可以有效提高查找速度）
-        ![findMethod](img/printExp_1.png)
+
+    ![printExp_1](https://user-images.githubusercontent.com/20512058/236656673-65ef7d5d-4173-47db-8a37-f9b8f2c7d74d.png)
 
 - **getApkInfo 获取 apk 信息** <a id="getApkInfo"></a>
   
-    ![getApkInfo](img/getApkInfo.png)
+    ![getApkInfo()](https://user-images.githubusercontent.com/20512058/236656682-d8ea973b-f7ca-47c6-868f-7ddf85974fed.png)
 
 - **callFunction 函数调用** <a id="callFunction"></a>
       
-     ![callFunction](img/callFunction.png)
-
+    ![callFunction](https://user-images.githubusercontent.com/20512058/236656689-eef6c0bf-8200-4f27-a191-5387030f320e.png)
 
 - **showAsm 基于frida.Instruction结合unity函数信息的反汇编** <a id="showAsm"></a>
     
-    ![showAsm](img/showAsm.png)
-    
-    ![showAsmSP](img/showAsmSP.png)
+    ![showAsm](https://user-images.githubusercontent.com/20512058/236656695-32d7c273-e445-49a8-be0c-9434f2bc78ab.png)
+
+    ![showAsmSP](https://user-images.githubusercontent.com/20512058/236656699-cb29554b-6926-403e-a45b-159a9407e3d3.png)
 
 - **showMethodInfo / MethodToShow 查看MethodInfo信息（后者多用在findMethod）showAddressInfo alias showMethodInfo(addressToMethod)** <a id="MethodInfo"></a>
-    
-    ![showMethodInfo](img/showMethodInfo.png)
+
+    ![showMethodInfo](https://user-images.githubusercontent.com/20512058/236656708-84116cb4-2690-43a9-8a65-dd44a181379d.png)
 
 - **showTypeParent 查看父级类型** <a id="showTypeParent"></a>
     
-    ![showTypeParent](img/showTypeParent.png)
+    ![showTypeParent](https://user-images.githubusercontent.com/20512058/236656714-36d19034-279d-4420-80a0-f79046f940c9.png)
 
 - **showComponents 查看挂载在对象上的脚本，建议配合使用lfs，OnPointerClick、printh也有调用** <a id="showComponents"></a>
-    
-    ![showComponents](img/showComponents.png)
+
+    ![showComponents](https://user-images.githubusercontent.com/20512058/236656718-036cd5ea-de33-488a-b526-4ee133c0d400.png)
 
 - **B breakPoint 断点函数类** <a id="bp"></a>
-  - B ('ClassName') === B(findClass('ClassName')),不会重复添加已添加的Method,不带参数即断点所有常用的方法
-  
-    ![breakPoint_B](img/breakPoint_B_0.png)
-  - BF 等价于原来的 B("filterStr") ,断点包含指定字符串的方法
-  
-    ![breakPoint_BF](img/breakPoint_BF.png)
 
-  - b ('Method_Pointer') / b('MethodInfo_Pointer')
-      
-    ![breakPoint_b](img/breakPoint_b_1.png)
+  > B ('ClassName') === B(findClass('ClassName')),不会重复添加已添加的Method,不带参数即断点所有常用的方法
 
-  - d / D : d === detachAll and d(ptr) === detach(ptr) / D()  === detachAll + clear list cache
-  - bp('filterMethodName') 断点包含 指定的函数名(filterMethodName)  的所有函数
+    ![breakPoint_B_0](https://user-images.githubusercontent.com/20512058/236656721-b3a7a959-d360-4532-89d6-cb8f2e3eea89.png)
+
+  > BF 等价于原来的 B("filterStr") ,断点包含指定字符串的方法
+
+    ![breakPoint_BF](https://user-images.githubusercontent.com/20512058/236656729-6a3225b8-cc8d-48f7-a867-7c4eed83b3c1.png)
+
+  > b ('Method_Pointer') / b('MethodInfo_Pointer')
+
+    ![breakPoint_b_1](https://user-images.githubusercontent.com/20512058/236656733-64d611d9-2f83-406e-9d85-f0f7c483e514.png)
+
+  > d / D : d === detachAll and d(ptr) === detach(ptr) / D()  === detachAll + clear list cache
+
+  > bp('filterMethodName') 断点包含 指定的函数名(filterMethodName)  的所有函数
 
 - **n/nn nop Function** <a id="np"></a>
   
-  - n / nn : n(ptr) === nop function and nn() === cancel nop function
+  > n / nn : n(ptr) === nop function and nn() === cancel nop function
 
-    ![nop](img/nop.png)
+    ![nop](https://user-images.githubusercontent.com/20512058/236656742-d899d38e-d147-461c-a283-b7367c0467ff.png)
 
 - **breakInline InlineHook** <a id="breakInline"></a>
   
-    ![breakInline](img/breakInline.png)
+    ![breakInline](https://user-images.githubusercontent.com/20512058/236656748-0f9929d3-62de-4088-b93d-659040089e6e.png)
     
 - **breakWithArgs 带参数断点** <a id="breakWithArgs"></a>
 
-    ![breakWithArgs](img/breakWithArgs.png)
+    ![breakWithArgs](https://user-images.githubusercontent.com/20512058/236656751-79f344bb-501b-4f20-90c2-b6b372f82db7.png)
 
 - **breakWithStack 带堆栈断点** <a id="breakWithStack"></a>
     
-    ![breakWithStack](img/breakWithStack.png)
+    ![breakWithStack](https://user-images.githubusercontent.com/20512058/236656754-792a8fd3-41c9-4b09-896e-4ed970c49ec2.png)
 
 - **dlopen : 提供一个早期的函数hook点** <a id="dlopen"></a>
   
-    ![dlopen](img/dlopen.png)
+    ![dlopen](https://user-images.githubusercontent.com/20512058/236656761-00a4803c-c8d9-484c-9426-c8f02e6b0a70.png)
 
 - **watch/watchDisabled MemoryAccessMonitor的简单封装（arm32易崩）** <a id="watch"></a>
   
-    ![watch](img/watch.png)
+    ![watch](https://user-images.githubusercontent.com/20512058/236656768-a653a7ac-2d9c-46ed-bff2-f1e408e489a7.png)
 
 - **StalkerTracePath StalkerTrace封装 分析调用顺序** <a id="StalkerTracePath"></a>
     
-    ![StalkerTracePath](img/StalkerTracePath.png)
+    ![StalkerTracePath](https://user-images.githubusercontent.com/20512058/236656770-f7d3937e-a60c-4700-a508-b47738ef5b0f.png)
 
 - **StalkerTraceEvent StalkerTraceEvent 分析事件** <a id="StalkerTraceEvent"></a>
-    
-    ![StalkerTraceEvent](img/StalkerTraceEvent.png)
+
+    ![StalkerTraceEvent](https://user-images.githubusercontent.com/20512058/236656779-e36def6c-eeda-4895-92c0-2e87644dd729.png)
 
 - **HookOnPointerClick ：Hook 点击事件** <a id="HookOnPointerClick"></a>
   
-    ![HookOnPointerClick](img/HookOnPointerClick.png)
+    ![HookOnPointerClick](https://user-images.githubusercontent.com/20512058/236656785-1bc17703-5df8-4bda-a0aa-dd987aaf8381.png)
 
 - **HookDebugLog : Hook Debug.Log** <a id="HookDebugLog"></a>
-    
-    ![HookDebugLog](img/HookDebugLog.png)
+
+    ![HookDebugLog](https://user-images.githubusercontent.com/20512058/236656799-e7e69a83-0a29-4c45-83c0-c802f026e9d4.png)
 
 - **HookSetActive : Hook SetActive** <a id="HookSetActive"></a>
-    
-    ![HookSetActive](img/HookSetActive.png)
+
+    ![HookSetActive](https://user-images.githubusercontent.com/20512058/236656806-20fa8bfc-4063-4c0e-b46c-3aa78bcd0261.png)
 
 - **HookPlayerPrefs : Hook PlayerPrefs** <a id="HookPlayerPrefs"></a>
     
-    ![HookPlayerPrefs](img/HookPlayerPrefs.png)
+    ![HookPlayerPrefs](https://user-images.githubusercontent.com/20512058/236656816-83577b03-2c6f-4ef6-b4cf-b74176d02445.png)
 
 - **B_Button : Hook Button** <a id="B_Button"></a>
     
-    ![B_Button](img/B_Button.png)
+    ![B_Button](https://user-images.githubusercontent.com/20512058/236656834-cb17f00b-9295-4e61-ad4e-52cb47b459e1.png)
 
-    ![B_Button](img/B_Button_1.png)
+    ![B_Button_1](https://user-images.githubusercontent.com/20512058/236656836-5fd2c23d-234a-448e-be2a-0b3fca20d017.png)
 
 - **PrintHierarchy : 打印当前场景的层级结构** <a id="PrintHierarchy"></a>
-  - 注意：arm64的地址用双引号包裹起来，arm32直接传递即可
-    ![PrintHierarchy](img/PrintHierarchy.png)
+
+  > 注意：arm64的地址用双引号包裹起来，arm32直接传递即可
+
+    ![PrintHierarchy](https://user-images.githubusercontent.com/20512058/236656958-7222638b-0dbb-48a5-834f-3c272b63e5d5.png)
 
 - **showArray : 打印Array** <a id="showArray"></a>
-    ![showArray](img/showArray.png)
+    
+    ![showArray](https://user-images.githubusercontent.com/20512058/236656968-d9cd2bd3-4be1-479f-a5f4-8da42aa230df.png)
 
 - **listModule (filterName: string) => void** <a id="listModule"></a>
   
-    ![listModule](img/listModule.png)
+    ![listModule](https://user-images.githubusercontent.com/20512058/236656983-3cf197d2-2e8e-4de9-ad18-b1820826c380.png)
 
 - **listModules (moduleName: string, printItems?: number) => void** <a id="listModules"></a>
   
-    ![listModules](img/listModules.png)
+    ![listModules](https://user-images.githubusercontent.com/20512058/236656990-695c74d1-289b-4476-9889-92934b1801fe.png)
 
 - **listThreads (maxCountThreads?: number) => void** <a id="listThreads"></a>
   
-    ![listThreads](img/listThreads.png)
+    ![listThreads](https://user-images.githubusercontent.com/20512058/236657025-7edbfa99-8ae0-45ad-be80-94d44ba31b22.png)
 
 - **findExport (exportName: string, moduleName?: string, callback?: (exp: ModuleExportDetails) => void) => void** <a id="findExport"></a>
   
-    ![findExport](img/findExport.png)
+    ![findExport](https://user-images.githubusercontent.com/20512058/236657034-9987438c-2cf3-4f28-b899-1f9808c733a7.png)
 
 - **findImport (moduleName: string, importName?: string) => void** <a id="findImport"></a>
 
-    ![findImport](img/findImport.png)
+    ![findImport](https://user-images.githubusercontent.com/20512058/236657038-9afc0706-49e4-41a3-8cb6-322a77bc9c89.png)
 
 - **lfs 详见 Il2cppHook\agent\bridge\fix\parseFields.ts 需要一个参数实例地址 可以去B()中找** <a id="lfs"></a>
-
-    ![lfs](img/lfs0.png)
+  
+    ![lfs0](https://user-images.githubusercontent.com/20512058/236657045-ad9c872a-521a-4554-b265-83cb81cdeafe.png)
     
 - **HttpGet** <a id="httpGet"></a>
 
-    ![httpGet](img/httpGet.png)
+    ![httpGet](https://user-images.githubusercontent.com/20512058/236657051-03fb5244-72d9-4bd4-ba96-903eb11184af.png)
 
 ...
 
-#### Test
+#### Experimental feature
 - 详见 Il2cppHook\agent\base\dynamic.ts (命令行补全)<a id="dynamic.ts"></a>
-  ![dynamic_2](img/dynamic_2.png)
-  ![dynamic_3](img/dynamic_3.png)
-  ![dynamic_1](img/dynamic_1.png)
+    ![dynamic_1](https://user-images.githubusercontent.com/20512058/236657061-f776b50b-3ab1-4218-8365-3a17425bad7c.png)
+    ![dynamic_2](https://user-images.githubusercontent.com/20512058/236657064-47d93aff-1b98-4da8-b78f-885149d47d30.png)
+    ![dynamic_3](https://user-images.githubusercontent.com/20512058/236657065-54592634-74c9-4a92-a22f-409fc624e32a.png)
