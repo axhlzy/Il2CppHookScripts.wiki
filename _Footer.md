@@ -1,0 +1,1 @@
+More export functions search source code `globalThis.`
