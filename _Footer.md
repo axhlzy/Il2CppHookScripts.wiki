@@ -1,1 +1,1 @@
-More export functions search source code `globalThis.`
+更多的导出函数你可以使用vscode搜索 `globalThis.`
