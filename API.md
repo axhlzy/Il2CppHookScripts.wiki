@@ -235,6 +235,11 @@
 - **HttpGet** <a id="httpGet"></a>
 
     ![httpGet](https://user-images.githubusercontent.com/20512058/236657051-03fb5244-72d9-4bd4-ba96-903eb11184af.png)
+    
+- **QBDI** <a id="QBDI"></a>
+
+    ![QBDI_0](https://github.com/axhlzy/Il2CppHookScripts/assets/20512058/28b23f48-b785-49e3-bede-c685141d53a2)
+    ![QBDI_1](https://github.com/axhlzy/Il2CppHookScripts/assets/20512058/95c0483b-b8f4-4cdc-a62a-6bd0ec9635b4)
 
 ...
 
