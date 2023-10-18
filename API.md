@@ -122,7 +122,7 @@
 
     ![breakPoint_B_0](https://user-images.githubusercontent.com/20512058/236656721-b3a7a959-d360-4532-89d6-cb8f2e3eea89.png)
 
-  > BF 等价于原来的 B("filterStr") ,断点包含指定字符串的方法
+  > BF 等价于原来的 B("filterStr") 断点包含(include)指定字符串的方法 / BFA("filterStr"): 指定类
 
     ![breakPoint_BF](https://user-images.githubusercontent.com/20512058/236656729-6a3225b8-cc8d-48f7-a867-7c4eed83b3c1.png)
 
@@ -148,9 +148,9 @@
 
     ![breakWithArgs](https://user-images.githubusercontent.com/20512058/236656751-79f344bb-501b-4f20-90c2-b6b372f82db7.png)
 
-- **breakWithStack 带堆栈断点** <a id="breakWithStack"></a>
+- **breakWithStack 带堆栈断点(补充了对il2cpp函数名及其偏移的解析)** <a id="breakWithStack"></a>
     
-    ![breakWithStack](https://user-images.githubusercontent.com/20512058/236656754-792a8fd3-41c9-4b09-896e-4ed970c49ec2.png)
+    ![breakWithStack ](https://github.com/axhlzy/Il2CppHookScripts/assets/20512058/6802bdba-6cb2-452a-a7a1-34d608680360)
 
 - **dlopen : 提供一个早期的函数hook点** <a id="dlopen"></a>
   
