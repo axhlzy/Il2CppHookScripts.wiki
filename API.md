@@ -46,11 +46,11 @@
      * ...
   6. Others
      * [get = httpGet / post = httpPost : get/post请求，不需要时注释减小体积](#httpGet)
-     * [allocCStr / allocUStr / allocVector / alloc / alloc : 分配字符串，分配内存]()
      * [dumpSo](#dumpSo)
      * [dumpMem](#dumpMem )
-     * [HookJavaLog / HookMotionEvent / findJavaClass : findJavaClass("dalvik.system.DexClassLoader")]
      * [iterClassLoader iterClassLoader(it=>{LOGD(it)})](#iterClassLoader)
+     * [HookJavaLog / HookMotionEvent / findJavaClass : findJavaClass("dalvik.system.DexClassLoader")]
+     * [allocCStr / allocUStr / allocVector / alloc / alloc : 分配字符串，分配内存]
      * [system/systemSU : 执行cmd命令]
      * [Toast : 弹出Toast]
   
@@ -241,11 +241,11 @@
 
     ![dumpSo](https://github.com/axhlzy/Il2CppHookScripts/assets/20512058/15682d23-fae2-42a4-87d5-aad22fa5c49c.png)
 
-- **dumpMem 内存中dump指定部分内存（args[0]:start ptr, args[1]:length）** <a id="dumpMem "></a>
+- **dumpMem 内存中dump指定部分内存（args[0]:start ptr, args[1]:length）** <a id="dumpMem"></a>
 
     ![dumpMem](https://github.com/axhlzy/Il2CppHookScripts/assets/20512058/25f0157f-d870-46f0-b68e-23310d858f80.png)
 
-- **iterClassLoader 回调函数 参数是classloader）** <a id="iterClassLoader "></a>
+- **iterClassLoader 回调函数 参数是classloader）** <a id="iterClassLoader"></a>
 
     ![iterClassLoader](https://github.com/axhlzy/Il2CppHookScripts/assets/20512058/109d2658-7432-419a-98ce-ac34a5026448)
 
