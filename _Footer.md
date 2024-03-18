@@ -1,1 +1,1 @@
-更多的导出函数你可以使用vscode搜索 `globalThis.`
+更多用法查看 `WIKI` 或者使用搜索 `globalThis.` 进行查看
