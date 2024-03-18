@@ -14,5 +14,4 @@ Welcome to the Il2CppHookScripts wiki!
 - 结合frida dismy以及动态方法信息的dump进行反汇编 `showAsm`
 - 常用Hook封装 `HookOnPointerClick/HookSetActive/B_Button/B_Text() ...`
 - 解析 挂载脚本 `showComponents` alias `PrintHierarchy` / `PrintHierarchyWithComponents`也有引入  <--- testing
-- 更多用法查看 `WIKI` 或者使用搜索 `globalThis.` 进行查看
 - ... 
