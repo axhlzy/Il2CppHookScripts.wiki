@@ -4,7 +4,8 @@
      * [c() == list_classes : 列出所有的 Classes](#list_classes)
      * [m() == list_methods : 列出所有的 Methods](#list_methods)
      * [f() == list_fields : 列出所有的 Fields](#list_fields)
-     * [findClass(className) : 查找类,一般配合 m() 使用 , m(findClass('className')) === m('className')](#findClass)
+     * ~~[findClass(className) : 查找类,一般配合 m() 使用 , m(findClass('className')) === m('className')](#findClass)~~ 
+     * [findClasses(className) : 查找类通常用这个,而不是上面的findclass](#findClasses)
      * [findMethod / find_method : 根据类名查找相关的函数](#findMethod)
      * [printExp : 查找名称为参数的函数,比较慢，但是方便](#printExp)
      * [getApkInfo : 获取 apk 信息](#getApkInfo)
@@ -15,14 +16,16 @@
      * [showComponents : 查看挂载的脚本](#showComponents)
   2. Breakpoint common functions
      * [B : breakPoint 断点函数类 / b : 断点指定的一个函数](#bp)
+     * [BF : 按照方法名过滤函数并下断点 : 断点指定的一个函数](#bf)
      * [n/nn : nop 指定的一个函数](#np)
+     * [A : Interpreter.attach](#attach)
      * [breakInline : InlineHook](#breakInline)
      * [breakWithArgs : 带参数断点](#breakWithArgs)
      * [breakWithStack : 带堆栈断点](#breakWithStack)
      * [dlopen.ts : 提供早期函数hook位置的回调](#dlopen)
      * [watch/watchDisabled : MemoryAccessMonitor的简单封装（arm32易崩）](#watch)
-     * [StalkerTracePath : StalkerTrace封装,分析调用顺序](#StalkerTracePath)
-     * [StalkerTraceEvent : StalkerTraceEvent,分析事件](#StalkerTraceEvent)
+     * ~~[StalkerTracePath : StalkerTrace封装,分析调用顺序](#StalkerTracePath)~~
+     * ~~[StalkerTraceEvent : StalkerTraceEvent,分析事件](#StalkerTraceEvent)~~
   3. Encapsulation of common function Hook
      * [HookOnPointerClick ：Hook 点击事件](#HookOnPointerClick)
      * [HookDebugLog : Hook Debug.Log](#HookDebugLog)
@@ -45,7 +48,7 @@
      * [lfs => Il2cppHook\agent\bridge\fix\parseFields.ts](#lfs)
      * ...
   6. Others
-     * [get = httpGet / post = httpPost : get/post请求，不需要时注释减小体积](#httpGet)
+     * ~~[get = httpGet / post = httpPost : get/post请求，不需要时注释减小体积](#httpGet)~~
      * [dumpSo](#dumpSo)
      * [dumpMem](#dumpMem )
      * [iterClassLoader iterClassLoader(it=>{LOGD(it)})](#iterClassLoader)
@@ -77,6 +80,10 @@
 - **findClass(className) 查找类,一般配合m()使用  m(findClass('className')) === m('className')** <a id="findClass"></a>
   
     ![findClass](https://user-images.githubusercontent.com/20512058/236656645-94e7bed9-c51c-4eec-a3be-0c53a3c26eda.png)
+
+- **findClasses(className) 查找类 <a id="findClasses"></a>
+  
+    ![findClasses](https://github.com/axhlzy/Il2CppHookScripts/assets/20512058/f5d2dc34-c628-4be4-b437-a9960654a752)
 
 - **findMethod 新版 / find_method 旧版** <a id="findMethod"></a>
 
@@ -123,7 +130,7 @@
 
     ![breakPoint_B_0](https://user-images.githubusercontent.com/20512058/236656721-b3a7a959-d360-4532-89d6-cb8f2e3eea89.png)
 
-  > BF 等价于原来的 B("filterStr") 断点包含(include)指定字符串的方法 / BFA("filterStr"): 指定类
+  > BF 等价于原来的 B("filterStr") 断点包含(include)指定字符串的方法 / BFA("filterStr"): 指定类 <a id="bf"></a>
 
     ![breakPoint_BF](https://user-images.githubusercontent.com/20512058/236656729-6a3225b8-cc8d-48f7-a867-7c4eed83b3c1.png)
 
@@ -140,6 +147,10 @@
   > n / nn : n(ptr) === nop function and nn() === cancel nop function
 
     ![nop](https://user-images.githubusercontent.com/20512058/236656742-d899d38e-d147-461c-a283-b7367c0467ff.png)
+
+- **Attach Address** <a id="attach"></a>
+
+    ![attach](https://github.com/axhlzy/Il2CppHookScripts/assets/20512058/e6633891-70dd-47f7-a82f-50a6a9a77dc8)
 
 - **breakInline InlineHook** <a id="breakInline"></a>
   
