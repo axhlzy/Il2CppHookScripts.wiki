@@ -6,7 +6,8 @@
      * [f() == list_fields : 列出所有的 Fields](#list_fields)
      * ~~[findClass(className) : 查找类,一般配合 m() 使用 , m(findClass('className')) === m('className')](#findClass)~~ 
      * [findClasses(className) : 查找类通常用这个,而不是上面的findclass](#findClasses)
-     * [findMethod / find_method : 根据类名查找相关的函数](#findMethod)
+     * ~~[findMethod / find_method : 根据类名查找相关的函数](#findMethod)~~
+     * [findMethods : 根据类名查找相关的函数](#findMethods)
      * [printExp : 查找名称为参数的函数,比较慢，但是方便](#printExp)
      * [getApkInfo : 获取 apk 信息](#getApkInfo)
      * [callFunction : 函数调用](#callFunction)
@@ -89,12 +90,18 @@
 
     ![findMethod](https://user-images.githubusercontent.com/20512058/236656654-d2da8169-5119-4174-a3ab-f20d7e0f7b65.png)
 
-- **printExp 作为findMethod的补充版，方便查找函数** <a id="printExp"></a>
+
+- **findMethods** <a id="findMethods"></a>
+
+    ![findMethods](https://github.com/axhlzy/Il2CppHookScripts/assets/20512058/212354e8-214a-481a-b4d6-5026044cd277)
+
+
+- **printExp 作为findMethods的补充版，方便查找函数** <a id="printExp"></a>
     - 第一个参数是查找的函数名
 
-    ![printExp_0](https://user-images.githubusercontent.com/20512058/236656669-896db149-3a5b-4d10-855a-f0670d06dabd.png)
+    ![printExp_0](https://github.com/axhlzy/Il2CppHookScripts/assets/20512058/6b3c4369-6a16-47b5-a8a6-0711bdfbd1e6)
 
-    - 第二个参数标识是否全局查找（默认在常用的函数中查找，因为是遍历嘛，这样可以有效提高查找速度）
+    - 第二个参数标识是否全局查找（默认(false)在常用的函数中查找，因为是遍历，这样可以有效提高查找速度）
 
     ![printExp_1](https://user-images.githubusercontent.com/20512058/236656673-65ef7d5d-4173-47db-8a37-f9b8f2c7d74d.png)
 
