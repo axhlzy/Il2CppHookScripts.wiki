@@ -57,6 +57,7 @@
      * [allocCStr / allocUStr / allocVector / alloc / alloc : 分配字符串，分配内存]
      * [system/systemSU : 执行cmd命令]
      * [Toast : 弹出Toast]
+     * [clear : 清屏]
   
 
 --- 
